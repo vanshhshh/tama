@@ -9,7 +9,6 @@ export function SmoothScroll({ children }: { children: React.ReactNode }) {
       duration: 1.1,
       lerp: 0.095,
       smoothWheel: true,
-      smoothTouch: false,
       wheelMultiplier: 0.9,
       touchMultiplier: 1.05,
     });
